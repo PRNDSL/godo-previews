@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ちいさな石窯ぱん工房 えん | 桜井市</title>
+<meta name="description" content="国産小麦と天然酵母のパンを、大きな石窯で焼いています。開くのは土曜と日曜だけ。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&amp;family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f2f1ef;
+  --surface: #e8e6e2;
+  --ink: #262320;
+  --muted: #57524c;
+  --line: #d6d2cc;
+  --accent: #b9531c;
+  --link: #a3471a;
+  --btn: #a3471a;
+  --btn-ink: #ffffff;
+  --hero-bg: #f2f1ef;
+  --hero-ink: #262320;
+  --hero-muted: #57524c;
+  --hero-accent: #a3471a;
+  --on-accent: #ffffff;
+  --mark: #f6d36b;
+  --fh: "Klee One", cursive;
+  --fb: "Zen Kaku Gothic New", sans-serif;
+  --hw: 600;
+  --ww: 400;
+  --r: 10px;
+  --px: clamp(20px, 5vw, 64px);
+  --m-bg: #d9d4cc;
+  --m1: #8b8279;
+  --m2: #e8762c;
+  --m3: #6f675f;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 16px; line-height: 1.85; letter-spacing: .03em; overflow-wrap: anywhere; line-break: strict; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--fh); font-weight: var(--hw); line-height: 1.3; letter-spacing: .02em; margin: 0; font-feature-settings: "palt"; }
+p, ul, ol, dl, dd, blockquote, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+.nw { display: inline-block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 var(--px); }
+
+.hero { background: var(--hero-bg); color: var(--hero-ink); }
+.kicker { font-weight: 700; font-size: 15px; color: var(--hero-accent); letter-spacing: .06em; }
+.lede { color: var(--hero-muted); max-width: 30em; font-size: 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 8px 32px; border-radius: var(--r); background: var(--btn); color: var(--btn-ink); font: 700 16px/1.4 var(--fb); letter-spacing: .04em; text-decoration: none; width: 100%; text-align: center; }
+.btn:hover { filter: brightness(1.08); }
+.btn { flex-wrap: wrap; }
+.btn span { white-space: nowrap; }
+.btn .num { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+.alt { font-size: 15px; }
+.alt a { color: inherit; }
+.addr-line { margin-top: 24px; font-size: 17px; font-weight: 700; }
+
+main section { border-top: 1px solid var(--line); }
+main section .wrap { padding-top: 64px; padding-bottom: 64px; display: grid; gap: 24px 64px; }
+h2 { font-size: clamp(24px, 6.4vw, 36px); }
+.h2-bar h2::before { content: ""; display: block; width: 40px; height: 6px; background: var(--accent); margin-bottom: 16px; border-radius: var(--r); }
+.h2-mark h2 { border-left: 6px solid var(--accent); padding-left: 16px; }
+.h2-under h2 { display: inline; background: linear-gradient(transparent 68%, var(--mark) 68%); }
+.note { color: var(--muted); margin-top: 12px; max-width: 26em; font-size: 15px; }
+
+.items { border-top: 2px solid var(--ink); }
+.items li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.items .item { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5.2vw, 26px); line-height: 1.45; }
+.items .tag { font-size: 14px; font-weight: 700; color: var(--link); }
+.body { max-width: 32em; font-size: 17px; }
+.body p + p { margin-top: 16px; }
+.quote { border-left: 4px solid var(--accent); padding: 4px 0 4px 24px; }
+.quote p { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(19px, 5vw, 26px); line-height: 1.7; }
+.quote cite { display: block; margin-top: 12px; color: var(--muted); font-style: normal; font-size: 14px; }
+.steps { counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+.steps li:first-child { border-top: 1px solid var(--line); }
+.steps li::before { content: counter(s); font-family: var(--fh); font-size: 28px; line-height: 1; color: var(--link); }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: top; }
+.hours th { padding-right: 16px; width: 7.5em; color: var(--muted); }
+.hours td { font-variant-numeric: tabular-nums; }
+.hours tr.dim td { color: var(--muted); }
+.place { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5vw, 28px); line-height: 1.6; }
+.more { display: inline-block; margin-top: 16px; color: var(--link); font-weight: 700; }
+.sub-note { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
+.contact { background: var(--surface); }
+.contact .actions { margin-top: 0; }
+.links { margin-top: 24px; display: grid; gap: 8px; }
+.links a { color: var(--link); font-weight: 700; }
+
+footer .wrap { display: grid; gap: 16px; padding-top: 48px; padding-bottom: 48px; color: var(--muted); font-size: 15px; }
+footer .brand { font-family: var(--fh); font-weight: var(--hw); font-size: 22px; line-height: 1.4; color: var(--ink); }
+.credit { font-size: 12px; }
+
+@media (min-width: 600px) { .btn { width: auto; } }
+@media (min-width: 960px) {
+  main section .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; padding-top: 96px; padding-bottom: 96px; }
+  footer .wrap { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+}
+
+.hero-art .wrap { display: grid; gap: 40px 64px; padding-top: 40px; padding-bottom: 64px; align-items: center; }
+.badge { display: inline-grid; place-items: center; width: 112px; aspect-ratio: 1; border: 2px solid var(--accent); border-radius: 50%; text-align: center; font: 700 13px/1.5 var(--fh); color: var(--link); padding: 8px; }
+.hero-art h1 { font-size: clamp(44px, 12vw, 96px); line-height: 1.1; margin-top: 20px; }
+.hero-art h1 .sub { display: block; font-size: max(.28em, 18px); letter-spacing: .06em; margin-top: 12px; color: var(--hero-muted); }
+.hero-art .lede { margin-top: 20px; }
+.art { background: var(--m-bg); border-radius: var(--r); aspect-ratio: 4 / 3; display: grid; place-items: center; overflow: hidden; }
+.roll { width: 62%; aspect-ratio: 1; border-radius: 50%; border: 14px solid var(--m1); background: repeating-radial-gradient(circle, var(--m2) 0 11px, var(--m3) 11px 19px); }
+.mochi { display: flex; align-items: flex-end; gap: 4%; width: 78%; justify-content: center; padding-bottom: 6%; border-bottom: 10px solid var(--m1); }
+.mochi i { display: block; width: 30%; aspect-ratio: 1.25; border-radius: 50% 50% 46% 46% / 62% 62% 38% 38%; background: var(--m2); box-shadow: inset 0 -8px 0 var(--m3); }
+.mochi i:nth-child(2) { width: 36%; }
+.oven { width: 74%; aspect-ratio: 1.5; border-radius: 50% 50% 0 0 / 80% 80% 0 0; background: repeating-linear-gradient(to bottom, var(--m1) 0 22px, var(--m3) 22px 25px); display: flex; align-items: flex-end; justify-content: center; }
+.oven::before { content: ""; width: 44%; aspect-ratio: 1.2; border-radius: 50% 50% 0 0 / 70% 70% 0 0; background: linear-gradient(to top, var(--m2) 0 28%, #2a211c 28%); }
+.galette { width: 66%; aspect-ratio: 1; border-radius: 50%; background: var(--m1); display: grid; place-items: center; }
+.galette::before { content: ""; width: 58%; aspect-ratio: 1; background: var(--m3); border: 10px solid var(--m2); border-radius: 6px; }
+.galette { position: relative; }
+.galette::after { content: ""; position: absolute; width: 18%; aspect-ratio: 1; border-radius: 50%; background: #f2b632; box-shadow: 0 0 0 6px #fbf6ea; }
+@media (min-width: 960px) { .hero-art .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); padding-top: 72px; padding-bottom: 96px; } .hero-art .art { order: -1; } }
+</style>
+</head>
+<body class="h2-mark">
+
+<header class="hero hero-art">
+  <div class="wrap">
+    <div>
+      <p class="badge">週末だけの<br>パン屋</p>
+      <h1><span class="nw">えん</span><span class="sub">ちいさな石窯ぱん工房</span></h1>
+      <p class="lede">国産小麦と天然酵母のパンを、大きな石窯で焼いています。開くのは土曜と日曜だけ。</p>
+      <div class="actions">
+        <a class="btn" href="tel:08057002606"><span>電話する</span> <span class="num">080-5700-2606</span></a>
+        <p class="alt"><a href="https://www.instagram.com/en_masumi/">予約・問い合わせはInstagramのDMでも</a></p>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true"><div class="oven"></div></div>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="s1">
+    <div class="wrap">
+      <div>
+        <h2 id="s1">えんのパン</h2>
+      </div>
+      <ul class="items">
+          <li><span class="item">国産小麦</span></li>
+          <li><span class="item">天然酵母</span></li>
+          <li><span class="item">木質ペレットの石窯</span><span class="tag">大きな石窯で焼きます</span></li>
+          <li><span class="item">季節のパン</span><span class="tag">季節の「おいしいもの」をパンに</span></li>
+          <li><span class="item">シュトレン</span></li>
+        </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="s2">
+    <div class="wrap">
+      <div>
+        <h2 id="s2">営業時間</h2>
+      </div>
+      <div>
+        <table class="hours">
+          <caption class="sr-only">営業時間</caption>
+          <tbody>
+            <tr><th scope="row">土・日</th><td>10:00〜16:00</td></tr>
+            <tr class="dim"><th scope="row">月〜金</th><td>お休み</td></tr>
+          </tbody>
+        </table>
+        <p class="sub-note">12月の営業日はFacebookとInstagramでお知らせしています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s3">
+    <div class="wrap">
+      <div>
+        <h2 id="s3">場所</h2>
+      </div>
+      <div>
+        <p class="place">奈良県桜井市<br>長谷寺の近く</p>
+        <p class="sub-note">くわしい場所はGoogleマップでご覧ください。</p>
+        <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=%E3%81%A1%E3%81%84%E3%81%95%E3%81%AA%E7%9F%B3%E7%AA%AF%E3%81%B1%E3%82%93%E5%B7%A5%E6%88%BF+%E3%81%88%E3%82%93+%E6%A1%9C%E4%BA%95%E5%B8%82">Googleマップで開く</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-h">お問い合わせ</h2>
+      </div>
+      <div>
+        <div class="actions"><a class="btn" href="tel:08057002606"><span>電話する</span> <span class="num">080-5700-2606</span></a></div>
+        <div class="links">
+          <a href="https://www.facebook.com/en.ishigamapan">Facebook</a>
+          <a href="https://www.instagram.com/en_masumi/">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="brand">ちいさな石窯ぱん工房 えん</p>
+      <p>奈良県桜井市</p>
+    </div>
+    <p class="credit">見本です(GO.DO ウェブ制作)</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蔵カフェ Fleurs de mars | 高島市</title>
+<meta name="description" content="ご先祖が残した築130年以上の蔵を改装した、小さなカフェ。琵琶湖を見ながら、ランチやスイーツを。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Shippori+Mincho:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #eef3f5;
+  --ink: #1b2329;
+  --muted: #4b5760;
+  --line: #d2dbe0;
+  --accent: #2f5f7a;
+  --link: #2b5770;
+  --btn: #2b5770;
+  --btn-ink: #ffffff;
+  --hero-bg: #ffffff;
+  --hero-ink: #1b2329;
+  --hero-muted: #4b5760;
+  --hero-accent: #2b5770;
+  --on-accent: #ffffff;
+  --mark: #f6d36b;
+  --fh: "Cormorant Garamond", "Shippori Mincho", serif;
+  --fb: "Shippori Mincho", serif;
+  --hw: 600;
+  --ww: 400;
+  --r: 2px;
+  --px: clamp(20px, 5vw, 64px);
+  --fsub: "Shippori Mincho", serif;
+  --m1: #3a4149;
+  --m2: #f2f2ef;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 16px; line-height: 1.85; letter-spacing: .03em; overflow-wrap: anywhere; line-break: strict; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--fh); font-weight: var(--hw); line-height: 1.3; letter-spacing: .02em; margin: 0; font-feature-settings: "palt"; }
+p, ul, ol, dl, dd, blockquote, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+.nw { display: inline-block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 var(--px); }
+
+.hero { background: var(--hero-bg); color: var(--hero-ink); }
+.kicker { font-weight: 700; font-size: 15px; color: var(--hero-accent); letter-spacing: .06em; }
+.lede { color: var(--hero-muted); max-width: 30em; font-size: 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 8px 32px; border-radius: var(--r); background: var(--btn); color: var(--btn-ink); font: 700 16px/1.4 var(--fb); letter-spacing: .04em; text-decoration: none; width: 100%; text-align: center; }
+.btn:hover { filter: brightness(1.08); }
+.btn { flex-wrap: wrap; }
+.btn span { white-space: nowrap; }
+.btn .num { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+.alt { font-size: 15px; }
+.alt a { color: inherit; }
+.addr-line { margin-top: 24px; font-size: 17px; font-weight: 700; }
+
+main section { border-top: 1px solid var(--line); }
+main section .wrap { padding-top: 64px; padding-bottom: 64px; display: grid; gap: 24px 64px; }
+h2 { font-size: clamp(24px, 6.4vw, 36px); }
+.h2-bar h2::before { content: ""; display: block; width: 40px; height: 6px; background: var(--accent); margin-bottom: 16px; border-radius: var(--r); }
+.h2-mark h2 { border-left: 6px solid var(--accent); padding-left: 16px; }
+.h2-under h2 { display: inline; background: linear-gradient(transparent 68%, var(--mark) 68%); }
+.note { color: var(--muted); margin-top: 12px; max-width: 26em; font-size: 15px; }
+
+.items { border-top: 2px solid var(--ink); }
+.items li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.items .item { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5.2vw, 26px); line-height: 1.45; }
+.items .tag { font-size: 14px; font-weight: 700; color: var(--link); }
+.body { max-width: 32em; font-size: 17px; }
+.body p + p { margin-top: 16px; }
+.quote { border-left: 4px solid var(--accent); padding: 4px 0 4px 24px; }
+.quote p { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(19px, 5vw, 26px); line-height: 1.7; }
+.quote cite { display: block; margin-top: 12px; color: var(--muted); font-style: normal; font-size: 14px; }
+.steps { counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+.steps li:first-child { border-top: 1px solid var(--line); }
+.steps li::before { content: counter(s); font-family: var(--fh); font-size: 28px; line-height: 1; color: var(--link); }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: top; }
+.hours th { padding-right: 16px; width: 7.5em; color: var(--muted); }
+.hours td { font-variant-numeric: tabular-nums; }
+.hours tr.dim td { color: var(--muted); }
+.place { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5vw, 28px); line-height: 1.6; }
+.more { display: inline-block; margin-top: 16px; color: var(--link); font-weight: 700; }
+.sub-note { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
+.contact { background: var(--surface); }
+.contact .actions { margin-top: 0; }
+.links { margin-top: 24px; display: grid; gap: 8px; }
+.links a { color: var(--link); font-weight: 700; }
+
+footer .wrap { display: grid; gap: 16px; padding-top: 48px; padding-bottom: 48px; color: var(--muted); font-size: 15px; }
+footer .brand { font-family: var(--fh); font-weight: var(--hw); font-size: 22px; line-height: 1.4; color: var(--ink); }
+.credit { font-size: 12px; }
+
+@media (min-width: 600px) { .btn { width: auto; } }
+@media (min-width: 960px) {
+  main section .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; padding-top: 96px; padding-bottom: 96px; }
+  footer .wrap { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+}
+
+.hero-quiet .wrap { display: grid; gap: 40px 64px; padding-top: 56px; padding-bottom: 64px; align-items: center; }
+.hero-quiet .head { display: flex; gap: 24px; align-items: flex-start; }
+.hero-quiet .kicker { writing-mode: vertical-rl; font-size: 15px; letter-spacing: .3em; border-left: 1px solid var(--accent); padding-left: 10px; flex: none; }
+.hero-quiet h1 { font-size: clamp(40px, 11vw, 80px); line-height: 1.15; letter-spacing: .06em; }
+.hero-quiet h1 .sub { display: block; font-size: max(.26em, 17px); letter-spacing: .12em; margin-top: 16px; color: var(--hero-muted); font-family: var(--fsub); }
+.hero-quiet .lede { margin-top: 28px; }
+.motif { width: 100%; }
+.waves { background: var(--accent); border-radius: var(--r); aspect-ratio: 4 / 3; display: grid; place-items: center; padding: 8%; }
+.waves svg { display: block; width: 100%; height: auto; color: #ffffff; }
+.lattice { aspect-ratio: 4 / 3; border-radius: var(--r); background-color: var(--m1); background-image: linear-gradient(45deg, transparent 44%, var(--m2) 44% 56%, transparent 56%), linear-gradient(-45deg, transparent 44%, var(--m2) 44% 56%, transparent 56%); background-size: 56px 56px; }
+.andon { width: min(60%, 240px); aspect-ratio: .7; margin: 0 auto; border: 6px solid var(--m1); background: repeating-linear-gradient(to bottom, var(--m2) 0 46px, var(--m1) 46px 49px); border-radius: 4px; }
+.tree { position: relative; width: min(80%, 360px); aspect-ratio: 1; margin: 0 auto; }
+.tree::before { content: ""; position: absolute; left: 46%; width: 8%; top: 52%; bottom: 0; background: var(--m2); border-radius: 2px; }
+.tree::after { content: ""; position: absolute; left: 8%; right: 8%; top: 0; aspect-ratio: 1.15; border-radius: 50%; background: radial-gradient(circle at 30% 40%, var(--m3) 0 5%, transparent 5.5%), radial-gradient(circle at 62% 30%, var(--m3) 0 5%, transparent 5.5%), radial-gradient(circle at 70% 62%, var(--m3) 0 5%, transparent 5.5%), radial-gradient(circle at 40% 66%, var(--m3) 0 5%, transparent 5.5%), var(--m1); }
+.box h1 { display: inline-block; border: 6px solid var(--accent); padding: 12px 28px 20px; }
+.box-motif { aspect-ratio: 1; width: min(70%, 300px); margin: 0 auto; border: 2px solid var(--line); background: linear-gradient(var(--m1), var(--m1)) 50% 100% / 100% 34% no-repeat; display: grid; place-items: center; }
+.box-motif::before { content: ""; width: 40%; aspect-ratio: 1; border: 2px solid var(--accent); }
+@media (min-width: 960px) { .hero-quiet .wrap { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); padding-top: 96px; padding-bottom: 104px; } }
+@media (min-width: 960px) { .hero-quiet .wrap.solo { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 959px) { .hero-quiet .motif { max-width: 420px; } }
+</style>
+</head>
+<body class="h2-bar">
+
+<header class="hero hero-quiet">
+  <div class="wrap">
+    <div>
+      <div class="head">
+        <p class="kicker">高島市マキノ町 蔵のカフェ</p>
+        <h1>Fleurs de mars<span class="sub">蔵カフェ</span></h1>
+      </div>
+      <p class="lede">ご先祖が残した築130年以上の蔵を改装した、小さなカフェ。琵琶湖を見ながら、ランチやスイーツを。</p>
+      <div class="actions">
+        <a class="btn" href="tel:0740281764"><span>電話する</span> <span class="num">0740-28-1764</span></a>
+        <p class="alt"><a href="https://www.instagram.com/infofleursde/">お休みの日はInstagramで</a></p>
+      </div>
+    </div>
+    <div class="motif" aria-hidden="true"><div class="lattice"></div></div>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="s1">
+    <div class="wrap">
+      <div>
+        <h2 id="s1">蔵でいただくもの</h2>
+        <p class="note">メニューと値段はお店でお確かめください。</p>
+      </div>
+      <ul class="items">
+          <li><span class="item">ランチ</span></li>
+          <li><span class="item">スイーツ</span></li>
+        </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="s2">
+    <div class="wrap">
+      <div>
+        <h2 id="s2">営業時間</h2>
+      </div>
+      <div>
+        
+        <p class="sub-note">営業時間とお休みは、InstagramかFacebookでお確かめください。</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s3">
+    <div class="wrap">
+      <div>
+        <h2 id="s3">場所</h2>
+      </div>
+      <div>
+        <p class="place">滋賀県高島市マキノ町海津2317</p>
+        <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%BB%8B%E8%B3%80%E7%9C%8C%E9%AB%98%E5%B3%B6%E5%B8%82%E3%83%9E%E3%82%AD%E3%83%8E%E7%94%BA%E6%B5%B7%E6%B4%A52317">Googleマップで開く</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-h">お問い合わせ</h2>
+      </div>
+      <div>
+        <div class="actions"><a class="btn" href="tel:0740281764"><span>電話する</span> <span class="num">0740-28-1764</span></a></div>
+        <div class="links">
+          <a href="https://www.facebook.com/kuracafefleursdemars">Facebook</a>
+          <a href="https://www.instagram.com/infofleursde/">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="brand">蔵カフェ Fleurs de mars</p>
+      <p>滋賀県高島市</p>
+    </div>
+    <p class="credit">見本です(GO.DO ウェブ制作)</p>
+  </div>
+</footer>
+
+</body>
+</html>
