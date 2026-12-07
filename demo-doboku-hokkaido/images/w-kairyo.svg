@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="畑の中を曲がる道道と、カーブに付けたガードレールの絵">
+  <rect width="320" height="200" fill="#dfe7ee"/>
+  <path d="M0 80 L60 62 L130 76 L200 56 L260 70 L320 60 L320 200 L0 200 Z" fill="#b8c59a"/>
+  <path d="M0 110 L320 96 L320 200 L0 200 Z" fill="#c9d3a8"/>
+  <path d="M-10 200 C60 160 90 130 170 118 C230 109 270 104 330 100 L330 116 C270 120 240 126 190 134 C120 146 100 176 60 210 Z" fill="#5d6872"/>
+  <path d="M30 200 C80 166 110 140 178 128 C236 117 272 112 330 108" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <path d="M64 206 C104 178 128 150 192 138 C240 129 276 124 330 120" fill="none" stroke="#e6ebef" stroke-width="5"/>
+  <g stroke="#2d3740" stroke-width="2"><line x1="90" y1="182" x2="90" y2="194"/><line x1="122" y1="160" x2="122" y2="171"/><line x1="160" y1="146" x2="160" y2="156"/><line x1="200" y1="137" x2="200" y2="146"/><line x1="240" y1="130" x2="240" y2="138"/></g>
+  <g fill="#8fa37a"><rect x="20" y="120" width="60" height="3"/><rect x="230" y="160" width="80" height="3"/><rect x="200" y="176" width="100" height="3"/></g>
+</svg>

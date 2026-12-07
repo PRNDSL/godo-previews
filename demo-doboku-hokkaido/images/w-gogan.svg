@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="コンクリートブロックを積んだ川の護岸の絵">
+  <rect width="320" height="200" fill="#dfe7ee"/>
+  <rect y="0" width="320" height="48" fill="#b8c59a"/>
+  <polygon points="0,48 320,48 320,120 0,120" fill="#a3aeb7"/>
+  <g stroke="#7d8992" stroke-width="2" fill="none">
+    <path d="M0 66 H320 M0 84 H320 M0 102 H320"/>
+    <path d="M20 48 V66 M60 48 V66 M100 48 V66 M140 48 V66 M180 48 V66 M220 48 V66 M260 48 V66 M300 48 V66"/>
+    <path d="M40 66 V84 M80 66 V84 M120 66 V84 M160 66 V84 M200 66 V84 M240 66 V84 M280 66 V84"/>
+    <path d="M20 84 V102 M60 84 V102 M100 84 V102 M140 84 V102 M180 84 V102 M220 84 V102 M260 84 V102 M300 84 V102"/>
+    <path d="M40 102 V120 M80 102 V120 M120 102 V120 M160 102 V120 M200 102 V120 M240 102 V120 M280 102 V120"/>
+  </g>
+  <rect y="120" width="320" height="80" fill="#6f9fc4"/>
+  <g stroke="#dbe9f3" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M30 146 q12 -6 24 0 t24 0"/><path d="M170 140 q12 -6 24 0 t24 0"/><path d="M100 174 q12 -6 24 0 t24 0"/><path d="M240 178 q12 -6 24 0"/>
+  </g>
+</svg>

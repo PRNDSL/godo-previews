@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>お問い合わせ|樺森建設株式会社</title>
+<meta name="description" content="工事のご相談、採用、そのほかのお問い合わせはお電話かフォームから。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Zen+Kaku+Gothic+New:wght@700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<p class="mihon">制作見本</p>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 20 40" aria-hidden="true"><clipPath id="lg"><polygon points="2,2 18,2 18,26 10,36 2,26"/></clipPath><g clip-path="url(#lg)"><rect width="20" height="40" fill="#c62f2a"/><rect y="10" width="20" height="5" fill="#fff"/><rect y="21" width="20" height="5" fill="#fff"/></g></svg>
+      <span><b>樺森建設株式会社</b><small>幌野町の土木工事と除雪</small></span>
+    </a>
+    <div class="sp-acts">
+      <a class="sp-tel" href="tel:000-000-0000"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>電話</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="gnav">メニュー</button>
+    </div>
+    <nav class="gnav" id="gnav" aria-label="サイト内">
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="company.html">会社案内</a></li>
+        <li><a href="works.html">施工実績</a></li>
+        <li><a href="recruit.html">採用情報</a></li>
+        <li><a href="contact.html" aria-current="page">お問い合わせ</a></li>
+      </ul>
+    </nav>
+    <a class="head-tel" href="tel:000-000-0000"><span>平日 8:00〜17:00</span><b>000-000-0000</b></a>
+  </div>
+</header>
+
+<main>
+  <div class="page-head">
+    <div class="wrap">
+      <h1>お問い合わせ</h1>
+      <p>工事のご相談、採用のこと、そのほかのご用件も、お電話かこのページのフォームからどうぞ。</p>
+    </div>
+  </div>
+
+  <section class="sec">
+    <div class="wrap contact">
+      <div class="callbox">
+        <h2>お電話・FAX</h2>
+        <dl>
+          <dt>電話(平日 8:00〜17:00)</dt>
+          <dd><a href="tel:000-000-0000">000-000-0000</a></dd>
+          <dt>FAX(24時間)</dt>
+          <dd>000-000-0000</dd>
+        </dl>
+        <p>冬の早朝は除雪に出ていて電話に出られないことがあります。その時は折り返しお電話します。</p>
+      </div>
+
+      <form class="form" id="form" action="#" method="get">
+        <h2 class="h2" style="margin-bottom:0">フォームでのお問い合わせ</h2>
+        <div class="field">
+          <label for="kind">ご用件</label>
+          <select id="kind">
+            <option>工事のご相談</option>
+            <option>採用について</option>
+            <option>そのほか</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="org">会社名・団体名</label>
+          <input id="org" type="text" autocomplete="organization">
+          <span class="hint">個人の方は空けたままで結構です</span>
+        </div>
+        <div class="field">
+          <label for="name">お名前<span class="req">必須</span></label>
+          <input id="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="tel">電話番号</label>
+          <input id="tel" type="tel" autocomplete="tel" inputmode="tel" pattern="[0-9０-９\-－ ]{10,14}" aria-describedby="tel-hint">
+          <span class="hint" id="tel-hint">数字とハイフンで入力してください</span>
+        </div>
+        <div class="field">
+          <label for="mail">メールアドレス<span class="req">必須</span></label>
+          <input id="mail" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="msg">内容<span class="req">必須</span></label>
+          <textarea id="msg" required></textarea>
+        </div>
+        <div><button class="btn" type="submit">送信する</button></div>
+        <p class="sent" id="sent" role="status" tabindex="-1"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<script>
+// 見本なので送らない。入力に問題が無い時だけここに来る(必須漏れはブラウザが知らせる)
+document.getElementById('form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var s = document.getElementById('sent');
+  s.textContent = '見本のため送信されません。実際のサイトでは、ここで受け付けの案内が出ます。';
+  s.classList.add('on');
+  s.focus();
+});
+</script>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div>
+      <b>樺森建設株式会社</b>
+      <address>〒000-0000 北海道幌野郡幌野町栄町3丁目18番地<br>TEL 000-000-0000 / FAX 000-000-0000</address>
+    </div>
+    <ul>
+      <li><a href="index.html">トップ</a></li>
+      <li><a href="company.html">会社案内</a></li>
+      <li><a href="works.html">施工実績</a></li>
+      <li><a href="recruit.html">採用情報</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+  </div>
+  <div class="wrap foot-note">
+    <p>このサイトは制作見本です。出てくる会社名・人名・地名・住所・数字はすべて架空のものです。</p>
+    <p>&copy; 樺森建設株式会社</p>
+  </div>
+</footer>
+<script>
+// スマホではメニューを畳む(JSが無い時はナビをそのまま出す)
+document.documentElement.classList.add('js');
+document.querySelector('.menu-btn').addEventListener('click', function () {
+  var open = document.getElementById('gnav').classList.toggle('open');
+  this.setAttribute('aria-expanded', open);
+  this.textContent = open ? '閉じる' : 'メニュー';
+});
+</script>
+</body>
+</html>

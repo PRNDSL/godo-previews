@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="舗装を打ち直した町道を上から見た絵">
+  <rect width="320" height="200" fill="#c9d3a8"/>
+  <rect x="0" y="50" width="320" height="100" fill="#6b7680"/>
+  <rect x="110" y="52" width="150" height="96" fill="#3f4952"/>
+  <rect x="0" y="54" width="320" height="3" fill="#fff"/><rect x="0" y="143" width="320" height="3" fill="#fff"/>
+  <g fill="#f2b705"><rect x="10" y="98" width="30" height="4"/><rect x="60" y="98" width="30" height="4"/><rect x="270" y="98" width="30" height="4"/></g>
+  <g fill="#ffffff" opacity=".85"><rect x="120" y="98" width="30" height="4"/><rect x="170" y="98" width="30" height="4"/><rect x="220" y="98" width="30" height="4"/></g>
+  <g><polygon points="96,40 104,40 108,60 92,60" fill="#e0752a"/><rect x="94" y="48" width="12" height="4" fill="#fff"/>
+  <polygon points="266,140 274,140 278,160 262,160" fill="#e0752a"/><rect x="264" y="148" width="12" height="4" fill="#fff"/></g>
+  <g fill="#a7b48a"><circle cx="30" cy="22" r="12"/><circle cx="200" cy="20" r="10"/><circle cx="60" cy="178" r="11"/><circle cx="250" cy="180" r="13"/></g>
+</svg>

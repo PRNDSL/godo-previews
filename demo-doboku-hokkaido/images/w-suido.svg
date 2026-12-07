@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="道路の下を掘って配水管を入れ替える断面の絵">
+  <rect width="320" height="200" fill="#b59a7a"/>
+  <rect width="320" height="40" fill="#dfe7ee"/>
+  <rect y="40" width="320" height="14" fill="#5d6872"/>
+  <rect y="54" width="320" height="18" fill="#a68a6a"/>
+  <g fill="#9b7f60"><circle cx="30" cy="120" r="4"/><circle cx="60" cy="160" r="3"/><circle cx="270" cy="130" r="4"/><circle cx="300" cy="170" r="3"/><circle cx="240" cy="180" r="3"/></g>
+  <polygon points="110,40 210,40 196,190 124,190" fill="#d8c3a5"/>
+  <g stroke="#2d3740" stroke-width="3"><line x1="114" y1="40" x2="126" y2="190"/><line x1="206" y1="40" x2="194" y2="190"/></g>
+  <g fill="#8e9aa4"><rect x="118" y="80" width="84" height="6"/><rect x="120" y="126" width="80" height="6"/></g>
+  <circle cx="160" cy="160" r="20" fill="#2f6fa6" stroke="#1d262d" stroke-width="3"/>
+  <circle cx="160" cy="160" r="12" fill="#9cc2e0"/>
+</svg>

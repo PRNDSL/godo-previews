@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420" role="img" aria-labelledby="t">
+  <title id="t">除雪された冬の道路と、道の端に並ぶ赤白の矢羽根</title>
+  <defs>
+    <clipPath id="arw"><polygon points="2,6 18,6 18,30 10,40 2,30"/></clipPath>
+    <symbol id="ya" viewBox="0 0 20 110">
+      <rect x="9" y="8" width="2.4" height="102" fill="#2d3740"/>
+      <g clip-path="url(#arw)">
+        <rect x="0" y="0" width="20" height="44" fill="#c62f2a"/>
+        <rect x="0" y="13" width="20" height="5" fill="#fff"/>
+        <rect x="0" y="25" width="20" height="5" fill="#fff"/>
+      </g>
+      <polygon points="2,6 18,6 18,30 10,40 2,30" fill="none" stroke="#8e1f1b" stroke-width="1"/>
+    </symbol>
+  </defs>
+  <rect width="600" height="420" fill="#dfe7ee"/>
+  <path d="M0 214 L70 170 L130 196 L210 140 L290 200 L360 158 L440 190 L520 150 L600 186 L600 240 L0 240 Z" fill="#c4d0da"/>
+  <path d="M0 226 L90 206 L190 220 L300 204 L420 222 L520 208 L600 220 L600 250 L0 250 Z" fill="#e9eef2"/>
+  <rect y="238" width="600" height="182" fill="#ffffff"/>
+  <!-- 道路 -->
+  <polygon points="292,238 308,238 470,420 130,420" fill="#5d6872"/>
+  <polygon points="296,238 304,238 330,420 270,420" fill="#66717b"/>
+  <g fill="#ffffff">
+    <polygon points="299.4,250 300.6,250 301.4,268 298.6,268"/>
+    <polygon points="298.4,284 301.6,284 302.8,310 297.2,310"/>
+    <polygon points="297,332 303,332 304.8,370 295.2,370"/>
+    <polygon points="295.2,392 304.8,392 306,420 294,420"/>
+  </g>
+  <!-- 寄せた雪 -->
+  <path d="M292 238 L130 420 L60 420 C90 380 150 330 200 300 C240 274 270 250 292 238 Z" fill="#f4f7f9" stroke="#cfd9e1" stroke-width="1.5"/>
+  <path d="M308 238 L470 420 L540 420 C510 380 450 330 400 300 C360 274 330 250 308 238 Z" fill="#f4f7f9" stroke="#cfd9e1" stroke-width="1.5"/>
+  <!-- 矢羽根(左) -->
+  <use href="#ya" x="70" y="200" width="44" height="242"/>
+  <use href="#ya" x="168" y="226" width="26" height="143"/>
+  <use href="#ya" x="222" y="232" width="16" height="88"/>
+  <use href="#ya" x="254" y="235" width="10" height="55"/>
+  <use href="#ya" x="273" y="236" width="6" height="33"/>
+  <!-- 矢羽根(右) -->
+  <use href="#ya" x="486" y="200" width="44" height="242"/>
+  <use href="#ya" x="406" y="226" width="26" height="143"/>
+  <use href="#ya" x="362" y="232" width="16" height="88"/>
+  <use href="#ya" x="336" y="235" width="10" height="55"/>
+  <use href="#ya" x="321" y="236" width="6" height="33"/>
+  <!-- 除雪車 -->
+  <g transform="translate(318 300)">
+    <rect x="6" y="2" width="44" height="30" rx="3" fill="#f2b705" stroke="#2d3740" stroke-width="2"/>
+    <rect x="12" y="7" width="32" height="12" rx="2" fill="#bcd0e0" stroke="#2d3740" stroke-width="1.5"/>
+    <rect x="22" y="-5" width="12" height="6" rx="1" fill="#e0752a" stroke="#2d3740" stroke-width="1.5"/>
+    <path d="M-6 30 L62 30 L68 44 L-12 44 Z" fill="#3b4650" stroke="#2d3740" stroke-width="2"/>
+    <rect x="4" y="32" width="10" height="8" fill="#1d262d"/>
+    <rect x="42" y="32" width="10" height="8" fill="#1d262d"/>
+  </g>
+  <!-- 舞う雪 -->
+  <g fill="#ffffff" opacity=".95">
+    <circle cx="60" cy="60" r="3"/><circle cx="140" cy="110" r="2.5"/><circle cx="230" cy="48" r="3"/>
+    <circle cx="330" cy="96" r="2"/><circle cx="410" cy="40" r="3"/><circle cx="500" cy="96" r="2.5"/>
+    <circle cx="560" cy="44" r="2"/><circle cx="96" cy="150" r="2"/><circle cx="460" cy="130" r="2"/>
+  </g>
+</svg>
