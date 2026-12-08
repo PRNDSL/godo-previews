@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deli&amp;kitchen halo | 安来市</title>
+<meta name="description" content="山陰の食材を、和と洋の料理にして、ワンプレートでお出しします。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #f2f6f3;
+  --ink: #18241d;
+  --muted: #4a5a50;
+  --line: #d2ddd5;
+  --accent: #2e7d55;
+  --link: #256847;
+  --btn: #ffffff;
+  --btn-ink: #1d5a3c;
+  --hero-bg: #1d5a3c;
+  --hero-ink: #ffffff;
+  --hero-muted: #e1efe7;
+  --hero-accent: #ffffff;
+  --on-accent: #ffffff;
+  --mark: #f6d36b;
+  --fh: "M PLUS 2", sans-serif;
+  --fb: "M PLUS 2", sans-serif;
+  --hw: 800;
+  --ww: 400;
+  --r: 8px;
+  --px: clamp(20px, 5vw, 64px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 16px; line-height: 1.85; letter-spacing: .03em; overflow-wrap: anywhere; line-break: strict; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--fh); font-weight: var(--hw); line-height: 1.3; letter-spacing: .02em; margin: 0; font-feature-settings: "palt"; }
+p, ul, ol, dl, dd, blockquote, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+.nw { display: inline-block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 var(--px); }
+
+.hero { background: var(--hero-bg); color: var(--hero-ink); }
+.kicker { font-weight: 700; font-size: 15px; color: var(--hero-accent); letter-spacing: .06em; }
+.lede { color: var(--hero-muted); max-width: 30em; font-size: 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 8px 32px; border-radius: var(--r); background: var(--btn); color: var(--btn-ink); font: 700 16px/1.4 var(--fb); letter-spacing: .04em; text-decoration: none; width: 100%; text-align: center; }
+.btn:hover { filter: brightness(1.08); }
+.btn { flex-wrap: wrap; }
+.btn span { white-space: nowrap; }
+.btn .num { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+.alt { font-size: 15px; }
+.alt a { color: inherit; }
+.addr-line { margin-top: 24px; font-size: 17px; font-weight: 700; }
+
+main section { border-top: 1px solid var(--line); }
+main section .wrap { padding-top: 64px; padding-bottom: 64px; display: grid; gap: 24px 64px; }
+h2 { font-size: clamp(24px, 6.4vw, 36px); }
+.h2-bar h2::before { content: ""; display: block; width: 40px; height: 6px; background: var(--accent); margin-bottom: 16px; border-radius: var(--r); }
+.h2-mark h2 { border-left: 6px solid var(--accent); padding-left: 16px; }
+.h2-under h2 { display: inline; background: linear-gradient(transparent 68%, var(--mark) 68%); }
+.note { color: var(--muted); margin-top: 12px; max-width: 26em; font-size: 15px; }
+
+.items { border-top: 2px solid var(--ink); }
+.items li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.items .item { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5.2vw, 26px); line-height: 1.45; }
+.items .tag { font-size: 14px; font-weight: 700; color: var(--link); }
+.body { max-width: 32em; font-size: 17px; }
+.body p + p { margin-top: 16px; }
+.quote { border-left: 4px solid var(--accent); padding: 4px 0 4px 24px; }
+.quote p { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(19px, 5vw, 26px); line-height: 1.7; }
+.quote cite { display: block; margin-top: 12px; color: var(--muted); font-style: normal; font-size: 14px; }
+.steps { counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+.steps li:first-child { border-top: 1px solid var(--line); }
+.steps li::before { content: counter(s); font-family: var(--fh); font-size: 28px; line-height: 1; color: var(--link); }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: top; }
+.hours th { padding-right: 16px; width: 7.5em; color: var(--muted); }
+.hours td { font-variant-numeric: tabular-nums; }
+.hours tr.dim td { color: var(--muted); }
+.place { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5vw, 28px); line-height: 1.6; }
+.more { display: inline-block; margin-top: 16px; color: var(--link); font-weight: 700; }
+.sub-note { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
+.contact { background: var(--surface); }
+.contact .actions { margin-top: 0; }
+.links { margin-top: 24px; display: grid; gap: 8px; }
+.links a { color: var(--link); font-weight: 700; }
+
+footer .wrap { display: grid; gap: 16px; padding-top: 48px; padding-bottom: 48px; color: var(--muted); font-size: 15px; }
+footer .brand { font-family: var(--fh); font-weight: var(--hw); font-size: 22px; line-height: 1.4; color: var(--ink); }
+.credit { font-size: 12px; }
+
+@media (min-width: 600px) { .btn { width: auto; } }
+@media (min-width: 960px) {
+  main section .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; padding-top: 96px; padding-bottom: 96px; }
+  footer .wrap { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+}
+
+.hero-band .wrap { display: grid; gap: 32px 64px; padding-top: 48px; padding-bottom: 56px; }
+.hero-band h1 { font-size: clamp(40px, 11vw, 88px); line-height: 1.12; margin-top: 8px; }
+.hero-band h1 .sub { display: block; font-size: max(.3em, 18px); letter-spacing: .06em; margin-top: 12px; }
+.hero-band .lede { margin-top: 20px; }
+.facts { background: var(--surface); color: var(--ink); border-radius: var(--r); border-top: 6px solid var(--accent); padding: 8px 24px; display: grid; grid-template-columns: auto minmax(0, 1fr); align-self: end; }
+.facts dt, .facts dd { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--muted); padding-right: 20px; font-size: 15px; white-space: nowrap; }
+.facts dt:last-of-type, .facts dd:last-of-type { border-bottom: 0; }
+.logs { background-image: repeating-linear-gradient(to bottom, transparent 0 46px, rgba(0,0,0,.18) 46px 48px); }
+.dots { background-image: radial-gradient(circle, rgba(255,255,255,.10) 2px, transparent 2.5px); background-size: 22px 22px; }
+@media (min-width: 960px) { .hero-band .wrap { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); padding-top: 88px; padding-bottom: 96px; } }
+</style>
+</head>
+<body class="h2-bar">
+
+<header class="hero hero-band dots">
+  <div class="wrap">
+    <div>
+      <p class="kicker">JR安来駅の中のデリキッチン</p>
+      <h1><span class="nw">halo</span><span class="sub">Deli &amp; kitchen</span></h1>
+      <p class="lede">山陰の食材を、和と洋の料理にして、ワンプレートでお出しします。</p>
+      <div class="actions">
+        <a class="btn" href="tel:0854232211"><span>電話する</span> <span class="num">0854-23-2211</span></a>
+      </div>
+    </div>
+    <dl class="facts" aria-label="基本の情報">
+      <dt>場所</dt><dd>JR安来駅の中</dd>
+      <dt>時間</dt><dd>9:00〜17:00</dd>
+      <dt>お休み</dt><dd>月曜</dd>
+    </dl>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="s1">
+    <div class="wrap">
+      <div>
+        <h2 id="s1">今週のメニュー</h2>
+      </div>
+      <div class="body">
+          <p>メニューは週ごとに変わります。今週の内容はFacebookに載せています。</p>
+        </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s2">
+    <div class="wrap">
+      <div>
+        <h2 id="s2">営業時間</h2>
+      </div>
+      <div>
+        <table class="hours">
+          <caption class="sr-only">営業時間</caption>
+          <tbody>
+            <tr><th scope="row">火〜日</th><td>9:00〜17:00(店内のラストオーダー 16:30)</td></tr>
+            <tr class="dim"><th scope="row">月</th><td>お休み</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s3">
+    <div class="wrap">
+      <div>
+        <h2 id="s3">場所</h2>
+      </div>
+      <div>
+        <p class="place">島根県安来市安来町2093-3<br>JR安来駅</p>
+        <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=DELI+%26+KITCHEN+halo+%E5%AE%89%E6%9D%A5%E9%A7%85">Googleマップで開く</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-h">お問い合わせ</h2>
+      </div>
+      <div>
+        <div class="actions"><a class="btn" href="tel:0854232211"><span>電話する</span> <span class="num">0854-23-2211</span></a></div>
+        <div class="links">
+          <a href="https://www.facebook.com/Delikitchen-halo-112129660523022">Facebook</a>
+          <a href="https://instagram.com/deli_kitchen_halo">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="brand">Deli&amp;kitchen halo</p>
+      <p>島根県安来市</p>
+    </div>
+    <p class="credit">見本です(GO.DO ウェブ制作)</p>
+  </div>
+</footer>
+
+</body>
+</html>

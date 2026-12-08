@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>珈琲豆の蔵 平蔵 | 富田林市</title>
+<meta name="description" content="富田林の寺内町、古い町並みの中の珈琲豆屋です。みりんを造っていた蔵を直して使っています。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&amp;family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #f3efe9;
+  --ink: #211a14;
+  --muted: #554a40;
+  --line: #ddd4c9;
+  --accent: #3b2a1e;
+  --link: #6b4a2e;
+  --btn: #3b2a1e;
+  --btn-ink: #ffffff;
+  --hero-bg: #ffffff;
+  --hero-ink: #211a14;
+  --hero-muted: #554a40;
+  --hero-accent: #6b4a2e;
+  --on-accent: #f5ede3;
+  --mark: #f6d36b;
+  --fh: "Shippori Mincho", serif;
+  --fb: "Zen Kaku Gothic New", sans-serif;
+  --hw: 700;
+  --ww: 400;
+  --r: 2px;
+  --px: clamp(20px, 5vw, 64px);
+  --noren-top: #8a6a4a;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 16px; line-height: 1.85; letter-spacing: .03em; overflow-wrap: anywhere; line-break: strict; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--fh); font-weight: var(--hw); line-height: 1.3; letter-spacing: .02em; margin: 0; font-feature-settings: "palt"; }
+p, ul, ol, dl, dd, blockquote, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+.nw { display: inline-block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 var(--px); }
+
+.hero { background: var(--hero-bg); color: var(--hero-ink); }
+.kicker { font-weight: 700; font-size: 15px; color: var(--hero-accent); letter-spacing: .06em; }
+.lede { color: var(--hero-muted); max-width: 30em; font-size: 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 8px 32px; border-radius: var(--r); background: var(--btn); color: var(--btn-ink); font: 700 16px/1.4 var(--fb); letter-spacing: .04em; text-decoration: none; width: 100%; text-align: center; }
+.btn:hover { filter: brightness(1.08); }
+.btn { flex-wrap: wrap; }
+.btn span { white-space: nowrap; }
+.btn .num { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+.alt { font-size: 15px; }
+.alt a { color: inherit; }
+.addr-line { margin-top: 24px; font-size: 17px; font-weight: 700; }
+
+main section { border-top: 1px solid var(--line); }
+main section .wrap { padding-top: 64px; padding-bottom: 64px; display: grid; gap: 24px 64px; }
+h2 { font-size: clamp(24px, 6.4vw, 36px); }
+.h2-bar h2::before { content: ""; display: block; width: 40px; height: 6px; background: var(--accent); margin-bottom: 16px; border-radius: var(--r); }
+.h2-mark h2 { border-left: 6px solid var(--accent); padding-left: 16px; }
+.h2-under h2 { display: inline; background: linear-gradient(transparent 68%, var(--mark) 68%); }
+.note { color: var(--muted); margin-top: 12px; max-width: 26em; font-size: 15px; }
+
+.items { border-top: 2px solid var(--ink); }
+.items li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.items .item { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5.2vw, 26px); line-height: 1.45; }
+.items .tag { font-size: 14px; font-weight: 700; color: var(--link); }
+.body { max-width: 32em; font-size: 17px; }
+.body p + p { margin-top: 16px; }
+.quote { border-left: 4px solid var(--accent); padding: 4px 0 4px 24px; }
+.quote p { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(19px, 5vw, 26px); line-height: 1.7; }
+.quote cite { display: block; margin-top: 12px; color: var(--muted); font-style: normal; font-size: 14px; }
+.steps { counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+.steps li:first-child { border-top: 1px solid var(--line); }
+.steps li::before { content: counter(s); font-family: var(--fh); font-size: 28px; line-height: 1; color: var(--link); }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: top; }
+.hours th { padding-right: 16px; width: 7.5em; color: var(--muted); }
+.hours td { font-variant-numeric: tabular-nums; }
+.hours tr.dim td { color: var(--muted); }
+.place { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5vw, 28px); line-height: 1.6; }
+.more { display: inline-block; margin-top: 16px; color: var(--link); font-weight: 700; }
+.sub-note { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
+.contact { background: var(--surface); }
+.contact .actions { margin-top: 0; }
+.links { margin-top: 24px; display: grid; gap: 8px; }
+.links a { color: var(--link); font-weight: 700; }
+
+footer .wrap { display: grid; gap: 16px; padding-top: 48px; padding-bottom: 48px; color: var(--muted); font-size: 15px; }
+footer .brand { font-family: var(--fh); font-weight: var(--hw); font-size: 22px; line-height: 1.4; color: var(--ink); }
+.credit { font-size: 12px; }
+
+@media (min-width: 600px) { .btn { width: auto; } }
+@media (min-width: 960px) {
+  main section .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; padding-top: 96px; padding-bottom: 96px; }
+  footer .wrap { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+}
+
+.hero-noren .wrap { padding-top: 24px; padding-bottom: 56px; text-align: center; }
+.rod { height: 10px; border-radius: 5px; background: var(--ink); }
+.noren { display: flex; gap: 10px; max-width: 880px; margin: 0 auto; }
+.noren .panel { flex: 1 1 0; min-width: 0; display: flex; align-items: center; justify-content: center; background: var(--accent); color: var(--on-accent); font-size: clamp(44px, 13vw, 128px); line-height: 1.1; padding: 28px 8px 36px; border-top: 10px solid var(--noren-top); position: relative; }
+.noren .label { position: absolute; top: 10px; right: 10px; writing-mode: vertical-rl; font: 700 13px/1 var(--fb); letter-spacing: .2em; }
+.catch { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(28px, 7.6vw, 56px); line-height: 1.35; margin-top: 40px; color: var(--hero-ink); }
+.hero-noren .lede { margin: 20px auto 0; }
+.hero-noren .actions { justify-content: center; }
+</style>
+</head>
+<body class="h2-mark">
+
+<header class="hero hero-noren">
+  <div class="wrap">
+    <div class="rod" aria-hidden="true"></div>
+    <h1 class="noren" aria-label="珈琲豆の蔵 平蔵"><span class="panel">平蔵<span class="label">珈琲豆の蔵</span></span></h1>
+    <p class="catch"><span class="nw">寺内町の蔵で、</span><span class="nw">珈琲豆を。</span></p>
+    <p class="lede">富田林の寺内町、古い町並みの中の珈琲豆屋です。みりんを造っていた蔵を直して使っています。</p>
+    <div class="actions">
+        <a class="btn" href="tel:09054619150"><span>電話する</span> <span class="num">090-5461-9150</span></a>
+      </div>
+  </div>
+</header>
+
+<main>
+  <section aria-labelledby="s1">
+    <div class="wrap">
+      <div>
+        <h2 id="s1">蔵のこと</h2>
+      </div>
+      <div class="body">
+          <p>大阪府でただ一つの、国の重要伝統的建造物群保存地区「じない町」にあります。</p>
+          <p>みりんの醸造蔵を改装し、蔵の歴史にふれられるようにしています。</p>
+        </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s2">
+    <div class="wrap">
+      <div>
+        <h2 id="s2">営業時間</h2>
+      </div>
+      <div>
+        <table class="hours">
+          <caption class="sr-only">営業時間</caption>
+          <tbody>
+            <tr><th scope="row">木〜月</th><td>10:00〜18:00</td></tr>
+            <tr class="dim"><th scope="row">火・水</th><td>お休み</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s3">
+    <div class="wrap">
+      <div>
+        <h2 id="s3">場所</h2>
+      </div>
+      <div>
+        <p class="place">大阪府富田林市富田林町23-39<br>じない町</p>
+        <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E9%98%AA%E5%BA%9C%E5%AF%8C%E7%94%B0%E6%9E%97%E5%B8%82%E5%AF%8C%E7%94%B0%E6%9E%97%E7%94%BA23-39">Googleマップで開く</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-h">お問い合わせ</h2>
+      </div>
+      <div>
+        <div class="actions"><a class="btn" href="tel:09054619150"><span>電話する</span> <span class="num">090-5461-9150</span></a></div>
+        <div class="links">
+          <a href="https://www.facebook.com/coffee.mamenokura.heizo">Facebook</a>
+          <a href="https://instagram.com/coffeeheizo">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="brand">珈琲豆の蔵 平蔵</p>
+      <p>大阪府富田林市</p>
+    </div>
+    <p class="credit">見本です(GO.DO ウェブ制作)</p>
+  </div>
+</footer>
+
+</body>
+</html>
