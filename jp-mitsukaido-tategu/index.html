@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>水海道建具 | 常総市</title>
+<meta name="description" content="室内建具とアルミサッシの専門店です。カーポート、テラス、玄関ドアのリフォームまで、私たちが責任を持って施工します。">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+2:wght@400;700;800&amp;family=Zen+Kaku+Gothic+New:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #ffffff;
+  --surface: #eef2f7;
+  --ink: #141b26;
+  --muted: #465061;
+  --line: #d3dae5;
+  --accent: #2a5aa0;
+  --link: #23508f;
+  --btn: #141b26;
+  --btn-ink: #ffffff;
+  --hero-bg: #ffffff;
+  --hero-ink: #141b26;
+  --hero-muted: #465061;
+  --hero-accent: #23508f;
+  --on-accent: #ffffff;
+  --mark: #cfe0f6;
+  --fh: "M PLUS 2", sans-serif;
+  --fb: "Zen Kaku Gothic New", sans-serif;
+  --hw: 800;
+  --ww: 400;
+  --r: 4px;
+  --px: clamp(20px, 5vw, 64px);
+  --m1: #141b26;
+  --m2: #2a5aa0;
+  --m3: #cfe0f6;
+  --pop-size: clamp(48px, 13vw, 120px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--fb); font-size: 16px; line-height: 1.85; letter-spacing: .03em; overflow-wrap: anywhere; line-break: strict; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3 { font-family: var(--fh); font-weight: var(--hw); line-height: 1.3; letter-spacing: .02em; margin: 0; font-feature-settings: "palt"; }
+p, ul, ol, dl, dd, blockquote, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+.nw { display: inline-block; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 var(--px); }
+
+.hero { background: var(--hero-bg); color: var(--hero-ink); }
+.kicker { font-weight: 700; font-size: 15px; color: var(--hero-accent); letter-spacing: .06em; }
+.lede { color: var(--hero-muted); max-width: 30em; font-size: 16px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 32px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 8px 32px; border-radius: var(--r); background: var(--btn); color: var(--btn-ink); font: 700 16px/1.4 var(--fb); letter-spacing: .04em; text-decoration: none; width: 100%; text-align: center; }
+.btn:hover { filter: brightness(1.08); }
+.btn { flex-wrap: wrap; }
+.btn span { white-space: nowrap; }
+.btn .num { font-variant-numeric: tabular-nums; letter-spacing: .06em; }
+.alt { font-size: 15px; }
+.alt a { color: inherit; }
+.addr-line { margin-top: 24px; font-size: 17px; font-weight: 700; }
+
+main section { border-top: 1px solid var(--line); }
+main section .wrap { padding-top: 64px; padding-bottom: 64px; display: grid; gap: 24px 64px; }
+h2 { font-size: clamp(24px, 6.4vw, 36px); }
+.h2-bar h2::before { content: ""; display: block; width: 40px; height: 6px; background: var(--accent); margin-bottom: 16px; border-radius: var(--r); }
+.h2-mark h2 { border-left: 6px solid var(--accent); padding-left: 16px; }
+.h2-under h2 { display: inline; background: linear-gradient(transparent 68%, var(--mark) 68%); }
+.note { color: var(--muted); margin-top: 12px; max-width: 26em; font-size: 15px; }
+
+.items { border-top: 2px solid var(--ink); }
+.items li { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; padding: 20px 0; border-bottom: 1px solid var(--line); }
+.items .item { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5.2vw, 26px); line-height: 1.45; }
+.items .tag { font-size: 14px; font-weight: 700; color: var(--link); }
+.body { max-width: 32em; font-size: 17px; }
+.body p + p { margin-top: 16px; }
+.quote { border-left: 4px solid var(--accent); padding: 4px 0 4px 24px; }
+.quote p { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(19px, 5vw, 26px); line-height: 1.7; }
+.quote cite { display: block; margin-top: 12px; color: var(--muted); font-style: normal; font-size: 14px; }
+.steps { counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+.steps li:first-child { border-top: 1px solid var(--line); }
+.steps li::before { content: counter(s); font-family: var(--fh); font-size: 28px; line-height: 1; color: var(--link); }
+.hours { width: 100%; border-collapse: collapse; }
+.hours th, .hours td { text-align: left; padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 400; vertical-align: top; }
+.hours th { padding-right: 16px; width: 7.5em; color: var(--muted); }
+.hours td { font-variant-numeric: tabular-nums; }
+.hours tr.dim td { color: var(--muted); }
+.place { font-family: var(--fh); font-weight: var(--hw); font-size: clamp(20px, 5vw, 28px); line-height: 1.6; }
+.more { display: inline-block; margin-top: 16px; color: var(--link); font-weight: 700; }
+.sub-note { margin-top: 12px; color: var(--muted); font-size: 15px; }
+
+.contact { background: var(--surface); }
+.contact .actions { margin-top: 0; }
+.links { margin-top: 24px; display: grid; gap: 8px; }
+.links a { color: var(--link); font-weight: 700; }
+
+footer .wrap { display: grid; gap: 16px; padding-top: 48px; padding-bottom: 48px; color: var(--muted); font-size: 15px; }
+footer .brand { font-family: var(--fh); font-weight: var(--hw); font-size: 22px; line-height: 1.4; color: var(--ink); }
+.credit { font-size: 12px; }
+
+@media (min-width: 600px) { .btn { width: auto; } }
+@media (min-width: 960px) {
+  main section .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; padding-top: 96px; padding-bottom: 96px; }
+  footer .wrap { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+}
+
+.hero-pop .wrap { display: grid; gap: 24px 48px; padding-top: 48px; padding-bottom: 56px; align-items: center; }
+.hero-pop h1 { font-size: var(--pop-size, clamp(56px, 17vw, 168px)); line-height: .98; letter-spacing: .01em; margin-top: 12px; overflow-wrap: normal; }
+.hero-pop h1 .sub { display: block; font: 700 clamp(16px, 4.4vw, 20px)/1.5 var(--fb); letter-spacing: .12em; margin-top: 16px; color: var(--hero-muted); }
+.hero-pop .lede { margin-top: 20px; }
+.stripes { height: 42px; background: linear-gradient(to bottom, var(--m1) 0 33.3%, var(--m2) 33.3% 66.6%, var(--m3) 66.6%); }
+.numeral { white-space: nowrap; font-family: var(--fh); font-size: clamp(112px, 22vw, 236px); line-height: .85; color: var(--accent); letter-spacing: -.03em; text-align: right; }
+.numeral small { display: block; font: 700 14px/1.5 var(--fb); letter-spacing: .1em; color: var(--hero-muted); margin-top: 16px; }
+@media (min-width: 960px) { .hero-pop .wrap { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); padding-top: 80px; padding-bottom: 96px; } }
+@media (max-width: 959px) { .numeral { order: 2; text-align: left; } }
+</style>
+</head>
+<body class="h2-bar">
+
+<header class="hero hero-pop">
+  <div class="wrap">
+    <div>
+      <p class="kicker">常総市の建具とサッシの専門店</p>
+      <h1><span class="nw">水海道</span><span class="nw">建具</span></h1>
+      <p class="lede">室内建具とアルミサッシの専門店です。カーポート、テラス、玄関ドアのリフォームまで、私たちが責任を持って施工します。</p>
+      <div class="actions">
+        <a class="btn" href="tel:0297235881"><span>電話する</span> <span class="num">0297-23-5881</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="stripes" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section aria-labelledby="s1">
+    <div class="wrap">
+      <div>
+        <h2 id="s1">取扱商品</h2>
+      </div>
+      <ul class="items">
+          <li><span class="item">カーポート</span></li>
+          <li><span class="item">テラス</span></li>
+          <li><span class="item">ウッドデッキ</span><span class="tag">腐らないウッドデッキ</span></li>
+          <li><span class="item">サンルーム</span></li>
+          <li><span class="item">リフォーム玄関ドア</span><span class="tag">YKK ap ドアリモ、LIXIL リシェント</span></li>
+          <li><span class="item">室内建具</span><span class="tag">ふすま、障子の張替えも</span></li>
+          <li><span class="item">真空硝子スペーシア</span></li>
+        </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="s2">
+    <div class="wrap">
+      <div>
+        <h2 id="s2">ご購入の流れ</h2>
+      </div>
+      <ol class="steps">
+          <li><span>まずはお電話で(FAX、メールでもOK)</span></li>
+          <li><span>商品の説明と、使う場所を拝見して、無料でお見積り</span></li>
+          <li><span>内容にご納得いただけたら、商品を手配</span></li>
+          <li><span>ご都合に合わせて取り付け、施工</span></li>
+          <li><span>施工完了後に、現金か銀行振り込みでお支払い</span></li>
+        </ol>
+    </div>
+  </section>
+
+  <section aria-labelledby="s3">
+    <div class="wrap">
+      <div>
+        <h2 id="s3">営業範囲</h2>
+      </div>
+      <div class="body">
+          <p>茨城県南、茨城県西地区、千葉県北部、埼玉県の一部エリアに対応しています。その他の地域も出張ご相談します。</p>
+          <p>お見積もりと現場調査は無料です。</p>
+        </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s4">
+    <div class="wrap">
+      <div>
+        <h2 id="s4">営業時間</h2>
+      </div>
+      <div>
+        <table class="hours">
+          <caption class="sr-only">営業時間</caption>
+          <tbody>
+            <tr><th scope="row">受付</th><td>毎日 8:00〜18:00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="s5">
+    <div class="wrap">
+      <div>
+        <h2 id="s5">場所</h2>
+      </div>
+      <div>
+        <p class="place">茨城県常総市<br>新井木町475</p>
+        <a class="more" href="https://www.google.com/maps/search/?api=1&amp;query=%E8%8C%A8%E5%9F%8E%E7%9C%8C%E5%B8%B8%E7%B7%8F%E5%B8%82%E6%96%B0%E4%BA%95%E6%9C%A8%E7%94%BA475">Googleマップで開く</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-h">お問い合わせ</h2>
+        <p class="note"><span class="nw">FAXは</span><span class="nw">0297-22-3788</span><span class="nw">です。</span></p>
+      </div>
+      <div>
+        <div class="actions"><a class="btn" href="tel:0297235881"><span>電話する</span> <span class="num">0297-23-5881</span></a></div>
+        <div class="links">
+          <a href="mailto:kakurada@dance.ocn.ne.jp">メール kakurada@dance.ocn.ne.jp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p class="brand">水海道建具</p>
+      <p>茨城県常総市</p>
+    </div>
+    <p class="credit">この見本は GO.DO ウェブ制作 が 水海道建具様の今のホームページの内容をもとに作ったものです</p>
+  </div>
+</footer>
+
+</body>
+</html>
